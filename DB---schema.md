@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<p><?xml version="1.0" encoding="utf-8" ?>
 <!-- SQL XML created by WWW SQL Designer, https://github.com/ondras/wwwsqldesigner/ -->
 <!-- Active URL: https://kitt.lewagon.com/db/2214 -->
 <sql>
@@ -133,4 +133,4 @@
 <part>id</part>
 </key>
 </table>
-</sql>
+</sql></p>
